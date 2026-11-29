@@ -29,8 +29,17 @@ pytest                               # roda os testes
 
 ```
 afd/            dfa.py  signatures.py  scanner.py  cli.py
-tests/          test_afd.py
+samples/        arquivos simulados + gerar_samples.py
+diagramas/      gerar_jflap.py, afd_exemplo.jff (JFLAP), figuras e entradas de teste
+tests/          test_afd.py  test_cli.py  test_jflap.py
 ```
+
+## Validação no JFLAP
+
+`python diagramas/gerar_jflap.py` gera um AFD pequeno ({he, she, his, hers}) com a
+mesma classe `DFA`. Abra `diagramas/afd_exemplo.jff` no JFLAP e use as entradas de
+`diagramas/entradas_jflap.md`. O `tests/test_jflap.py` faz a mesma conferência
+automaticamente (lê o `.jff` e compara com o código).
 
 ## Segurança
 

@@ -1,0 +1,28 @@
+digraph AFD {
+  rankdir=LR;
+  node [shape=circle];
+  __start [shape=point];
+  __start -> q0;
+  q2 [shape=doublecircle, xlabel="he"];
+  q5 [shape=doublecircle, xlabel="he,she"];
+  q7 [shape=doublecircle, xlabel="his"];
+  q9 [shape=doublecircle, xlabel="hers"];
+  q0 -> q1 [label="h"];
+  q0 -> q3 [label="s"];
+  q1 -> q2 [label="e"];
+  q1 -> q6 [label="i"];
+  q2 -> q8 [label="r"];
+  q3 -> q4 [label="h"];
+  q4 -> q5 [label="e"];
+  q6 -> q7 [label="s"];
+  q8 -> q9 [label="s"];
+  q1 -> q0 [style=dashed, color=gray];
+  q2 -> q0 [style=dashed, color=gray];
+  q3 -> q0 [style=dashed, color=gray];
+  q4 -> q1 [style=dashed, color=gray];
+  q5 -> q2 [style=dashed, color=gray];
+  q6 -> q0 [style=dashed, color=gray];
+  q7 -> q3 [style=dashed, color=gray];
+  q8 -> q0 [style=dashed, color=gray];
+  q9 -> q3 [style=dashed, color=gray];
+}
