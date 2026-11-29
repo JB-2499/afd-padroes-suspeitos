@@ -60,3 +60,8 @@ def test_scan_file(tmp_path):
 
 def test_dot():
     assert "digraph AFD" in DFA({"ab": b"ab"}).to_dot()
+
+def test_limitacao_script_legitimo_de_download():
+    # Falso positivo conhecido: a ferramenta nao analisa o contexto
+    data = b'CreateObject("MSXML2.XMLHTTP")\r\nCreateObject("ADODB.Stream")\r\n'
+    assert Scanner().scan_bytes(data).suspicious
